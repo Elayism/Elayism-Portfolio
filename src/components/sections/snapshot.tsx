@@ -1,7 +1,5 @@
 "use client";
 
-import { Badge } from "@/components/ui/badge";
-
 export function Snapshot() {
   const cards = [
     {
@@ -51,10 +49,10 @@ export function Snapshot() {
   ];
 
   return (
-    <section className="py-24 border-y border-white/10 bg-black/50">
+    <section className="py-24 border-y border-white/10 bg-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl font-semibold tracking-tight text-white mb-4">
+          <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-white mb-4">
             A multidisciplinary background, grounded in practical work.
           </h2>
           <p className="text-lg text-white/70 leading-relaxed">
@@ -68,26 +66,32 @@ export function Snapshot() {
           {cards.map((card, i) => (
             <div
               key={i}
-              className="rounded-xl border border-white/10 bg-white/5 p-8 hover:bg-white/10 transition-colors"
+              className="rounded-xl border border-white/10 bg-white/5 p-8 hover:bg-white/10 transition-colors group"
             >
-              <div className="flex items-center gap-2 mb-4">
-                <span className="text-accent">{card.icon}</span>
+              <div className="flex items-center gap-2.5 mb-5">
+                <div className="w-8 h-8 rounded bg-accent/10 flex items-center justify-center text-accent">
+                  {card.icon}
+                </div>
                 <span className="text-sm font-semibold text-white uppercase tracking-wider">
                   {card.title}
                 </span>
               </div>
-              <p className="text-white/70 leading-relaxed text-sm">{card.body}</p>
+              <p className="text-sm text-white/70 leading-relaxed">
+                {card.body}
+              </p>
             </div>
           ))}
         </div>
 
+        <hr className="section-divider mb-12" />
+
         <div className="rounded-xl border border-white/10 bg-white/5 p-8">
-          <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">
-            Optional facts
+          <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-6">
+            At a glance
           </h3>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-white/60">
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-white/60">
             {facts.map((fact, i) => (
-              <li key={i} className="flex items-center gap-2">
+              <li key={i} className="flex items-center gap-3">
                 <span className="w-1 h-1 rounded-full bg-accent"></span>
                 {fact}
               </li>

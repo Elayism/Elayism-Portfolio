@@ -7,12 +7,12 @@ export function About() {
     {
       title: "Build with purpose.",
       body:
-        "I like creating things that solve an actual problem, whether that's a website, an internal tool, or a more organized workflow.",
+        "I like creating things that solve an actual problem, whether that&apos;s a website, an internal tool, or a more organized workflow.",
     },
     {
       title: "Make technology understandable.",
       body:
-        "Good technical work isn't only about making something function. It's also about helping people understand and use it.",
+        "Good technical work isn&apos;t only about making something function. It&apos;s also about helping people understand and use it.",
     },
     {
       title: "Stay adaptable.",
@@ -27,21 +27,22 @@ export function About() {
     {
       title: "Keep learning.",
       body:
-        "I don't see a career as a fixed identity. It's a collection of skills, experiences, experiments, and lessons that keep developing.",
+        "I don&apos;t see a career as a fixed identity. It&apos;s a collection of skills, experiences, experiments, and lessons that keep developing.",
     },
   ];
 
   return (
-    <section id="about" className="py-24 border-y border-white/10">
+    <section id="about" className="py-24 border-y border-white/10 bg-black/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-start">
-          <div className="lg:col-span-1 order-2 lg:order-1 mb-12 lg:mb-0">
-            <div className="relative w-full aspect-square">
+          <div className="order-2 lg:order-1 mb-12 lg:mb-0">
+            <div className="relative">
+              <div className="absolute -inset-1 bg-gradient-to-r from-accent to-white/20 rounded-2xl blur opacity-20 animate-pulse"></div>
               <PlaceholderImage
                 src="/public/images/profile/elay-portrait-secondary.webp"
                 alt="Portrait of Elijah Sam De Guzman"
                 label="Secondary portrait placeholder"
-                className="w-full h-full object-cover"
+                className="w-full h-[500px] object-cover rounded-2xl border border-white/10 bg-white/5"
                 fallbackLabel="Secondary portrait"
               />
             </div>
@@ -53,8 +54,8 @@ export function About() {
             </h2>
 
             <p className="text-lg text-white/70 leading-relaxed mb-8">
-              I'm Elijah Sam De Guzman, a Philippines-based technology and
-              digital operations professional with a background that doesn't
+              I&apos;m Elijah Sam De Guzman, a Philippines-based technology and
+              digital operations professional with a background that doesn&apos;t
               fit into just one box.
             </p>
 
@@ -77,8 +78,8 @@ export function About() {
               use digital tools.
             </p>
 
-            <p className="text-lg text-white/70 leading-relaxed mb-8">
-              I've also worked in customer support and BPO environments,
+            <p className="text-lg text-white/70 leading-relaxed mb-10">
+              I&apos;ve also worked in customer support and BPO environments,
               where clear communication, patience, troubleshooting, and
               follow-through matter. In another role, I reviewed legal
               materials for AI training data, following structured guidelines
@@ -93,15 +94,17 @@ export function About() {
               helping people solve problems, and making systems more useful.
             </p>
 
-            <p className="text-lg text-white/70 leading-relaxed mb-10">
-              I'm interested in work where technology and people meet,
+            <p className="text-lg text-white/70 leading-relaxed mb-12">
+              I&apos;m interested in work where technology and people meet,
               especially roles that value adaptability, clear communication,
               practical problem-solving, and continuous learning.
             </p>
           </div>
         </div>
 
-        <div className="mt-16">
+        <hr className="section-divider mb-16" />
+
+        <div>
           <h3 className="text-xl font-semibold text-white mb-8">
             Personal working philosophy
           </h3>
@@ -109,7 +112,7 @@ export function About() {
             {philosophy.map((item, i) => (
               <div
                 key={i}
-                className="rounded-xl border border-white/10 bg-white/5 p-8"
+                className="rounded-xl border border-white/10 bg-white/5 p-8 hover:bg-white/10 transition-colors"
               >
                 <h4 className="text-sm font-semibold text-accent mb-3 uppercase tracking-wider">
                   {item.title}

@@ -11,6 +11,7 @@ import { Experience } from "@/components/sections/experience";
 import { Skills } from "@/components/sections/skills";
 import { Personal } from "@/components/sections/personal";
 import { Contact } from "@/components/sections/contact";
+import { BackToTop } from "@/components/ui/back-to-top";
 
 export default function Home() {
   return (
@@ -27,6 +28,7 @@ export default function Home() {
         <Personal />
         <Contact />
       </main>
+      <BackToTop />
       <Footer />
     </div>
   );

@@ -1,16 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect } from "react";
 import { footerLinks } from "@/data/links";
 
 export function Footer() {
-  const [year, setYear] = useState<number | null>(null);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
-
   return (
     <footer
       className="border-t border-white/10 bg-black pt-12 pb-8"
@@ -38,8 +31,7 @@ export function Footer() {
         </div>
 
         <p className="text-xs text-white/30 text-center font-mono">
-          {year ? `&copy; ${year}` : "&copy; 2026"} Elijah Sam De Guzman. Built
-          with curiosity and care.
+          &copy; 2026 Elijah Sam De Guzman. Built with curiosity and care.
         </p>
       </div>
     </footer>

@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { projects } from "@/data/projects";
 import { PlaceholderImage } from "@/components/ui/placeholder-image";
 import { Badge } from "@/components/ui/badge";
@@ -11,20 +10,28 @@ export function Projects() {
   ].sort();
 
   return (
-    <section id="work" className="py-24 border-y border-white/10">
+    <section id="work" className="py-24 border-y border-white/10 bg-black/40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-6 mb-12">
+        <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-6 mb-14">
           <div>
             <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-white mb-2">
               Selected work
             </h2>
-            <p className="text-white/60">A gallery of projects I have worked on.</p>
+            <p className="text-white/60">
+              A gallery of projects I have worked on. Cards marked &quot;case
+              study&quot; show described work without a public link.
+            </p>
           </div>
 
-          <div className="flex flex-wrap gap-2">
-            <Badge className="cursor-pointer hover:bg-white/10 transition-colors">All</Badge>
+          <div className="flex flex-wrap gap-3">
+            <Badge className="cursor-pointer hover:bg-white/10 transition-colors border border-white/10 bg-white/5 text-white/60">
+              All
+            </Badge>
             {categories.map((cat) => (
-              <Badge key={cat} className="cursor-pointer hover:bg-white/10 transition-colors">
+              <Badge
+                key={cat}
+                className="cursor-pointer hover:bg-white/10 transition-colors border border-white/10 bg-white/5 text-white/60"
+              >
                 {cat}
               </Badge>
             ))}
@@ -32,14 +39,15 @@ export function Projects() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project, i) => (
-            <ProjectCard key={project.id} project={project} index={i} />
+          {projects.map((project) => (
+            <ProjectCard key={project.id} project={project} />
           ))}
         </div>
 
-        <div className="mt-12 text-center text-white/50 text-sm font-mono">
-          Project links go live when public URLs are verified. Cards marked
-          "case study" show described work without a public link.
+        <hr className="section-divider mt-16" />
+
+        <div className="mt-8 text-center text-white/50 text-sm font-mono">
+          Project links go live when public URLs are verified.
         </div>
       </div>
     </section>
@@ -48,16 +56,14 @@ export function Projects() {
 
 function ProjectCard({
   project,
-  index,
 }: {
   project: typeof projects[number];
-  index: number;
 }) {
   return (
     <article
-      className="rounded-xl border border-white/10 bg-white/5 overflow-hidden hover:border-white/20 transition-colors group"
+      className="rounded-xl border border-white/10 bg-white/5 overflow-hidden hover:border-white/20 transition-all duration-300 group"
     >
-      <div className="relative h-48 overflow-hidden">
+      <div className="relative h-52 overflow-hidden">
         <PlaceholderImage
           src={project.image}
           alt={`Project image for ${project.title}`}
@@ -68,10 +74,11 @@ function ProjectCard({
         {project.externalUrl && (
           <a
             href={project.externalUrl}
+            target="_blank"
             rel="noopener noreferrer"
-            className="absolute top-4 right-4 z-10 flex items-center gap-1.5 rounded-full bg-black/80 px-3 py-1.5 text-xs font-mono text-white backdrop-blur hover:bg-accent hover:text-black transition-colors"
+            className="absolute top-4 right-4 z-10 flex items-center gap-2 rounded-full bg-accent text-black px-3 py-1.5 text-xs font-bold hover:bg-lime-300 transition-colors shadow-lg shadow-accent/30"
           >
-            <span>Open site</span>
+            Open site
             <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6m4 6v4m4-6v4m4-6H6m4 0 4 4m0 0-4-4m4 4V3" />
             </svg>
@@ -90,7 +97,7 @@ function ProjectCard({
             </Badge>
           ))}
         </div>
-        <h3 className="text-lg font-semibold text-white mb-2">
+        <h3 className="text-lg font-semibold text-white mb-2 leading-tight">
           {project.title}
         </h3>
         <p className="text-sm text-white/70 leading-relaxed mb-4">
@@ -103,12 +110,13 @@ function ProjectCard({
             </Badge>
           ))}
         </div>
-        <div className="flex items-center gap-2 text-xs font-mono text-white/40">
+        <div className="flex items-center gap-2 text-xs font-mono text-white/40 mb-4">
           {project.role && <span>{project.role}</span>}
+          {project.role && project.period && <span className="mx-1">·</span>}
           {project.period && <span>{project.period}</span>}
         </div>
         {project.disclaimer && (
-          <p className="mt-3 text-[10px] text-white/40 italic">
+          <p className="text-[10px] text-white/40 italic leading-relaxed">
             {project.disclaimer}
           </p>
         )}

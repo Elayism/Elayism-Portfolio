@@ -4,7 +4,7 @@ import { PlaceholderImage } from "@/components/ui/placeholder-image";
 
 export function Personal() {
   return (
-    <section id="personal" className="py-24 border-y border-white/10 bg-black/50">
+    <section id="personal" className="py-24 border-y border-white/10 bg-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-white mb-4">
@@ -49,6 +49,8 @@ export function Personal() {
             body="Games and problem-solving activities, represented as a small visual card."
           />
         </div>
+
+        <hr className="section-divider mt-16" />
       </div>
     </section>
   );
@@ -66,18 +68,20 @@ function InterestCard({
   body: string;
 }) {
   return (
-    <div className="rounded-xl border border-white/10 bg-white/5 p-8 flex flex-col">
-      <div className="relative h-40 mb-6 overflow-hidden rounded-lg border border-white/10 bg-white/5">
+    <div className="rounded-xl border border-white/10 bg-white/5 p-8 flex flex-col group hover:bg-white/10 transition-colors">
+      <div className="relative h-40 mb-5 overflow-hidden rounded-lg border border-white/10 bg-white/5">
         <PlaceholderImage
           src={image}
           alt={label}
           label={label}
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           fallbackLabel={label}
         />
       </div>
-      <h3 className="text-lg font-semibold text-white mb-3">{title}</h3>
-      <p className="text-sm text-white/70 leading-relaxed flex-1 mb-6">
+      <h3 className="text-lg font-semibold text-white mb-3">
+        {title}
+      </h3>
+      <p className="text-sm text-white/70 leading-relaxed">
         {body}
       </p>
     </div>
