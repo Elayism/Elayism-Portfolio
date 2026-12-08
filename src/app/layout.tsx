@@ -16,14 +16,14 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://elayism-portfolio.vercel.app"),
   title: {
-    template: "%s | Elay Sam De Guzman",
-    default: "Elay Sam De Guzman | Web Development, Digital Operations & Technical Support",
+    template: "%s | Elijah Sam De Guzman",
+    default: "Elijah Sam De Guzman | Web Development, Digital Operations & Technical Support",
   },
   description:
-    "Elay Sam De Guzman is a Philippines-based technology and digital operations professional with experience in web development, website administration, IT support, customer service, CRM, AI-assisted workflows, and technical education.",
+    "Elijah Sam De Guzman is a Philippines-based technology and digital operations professional with experience in web development, website administration, IT support, customer service, CRM, AI-assisted workflows, and technical education.",
   keywords: [
-    "Elay Sam De Guzman",
-    "Elay",
+    "Elijah Sam De Guzman",
+    "Elijah",
     "elayism",
     "Web Developer Philippines",
     "Full-Stack Developer",
@@ -38,33 +38,33 @@ export const metadata: Metadata = {
     "Accessibility technology",
     "Video Editing Instructor",
   ],
-  authors: [{ name: "Elay Sam De Guzman", url: "https://elayism.github.io/MyPortfolio" }],
-  creator: "Elay Sam De Guzman",
-  publisher: "Elay Sam De Guzman",
+  authors: [{ name: "Elijah Sam De Guzman", url: "https://elayism.github.io/MyPortfolio" }],
+  creator: "Elijah Sam De Guzman",
+  publisher: "Elijah Sam De Guzman",
   robots: "index, follow",
   openGraph: {
     type: "website",
     locale: "en_PH",
     url: "https://elayism-portfolio.vercel.app",
-    siteName: "Elay Sam De Guzman",
-    title: "Elay Sam De Guzman | Web Development, Digital Operations & Technical Support",
+    siteName: "Elijah Sam De Guzman",
+    title: "Elijah Sam De Guzman | Web Development, Digital Operations & Technical Support",
     description:
-      "Elay Sam De Guzman is a Philippines-based technology and digital operations professional with experience in web development, website administration, IT support, customer service, CRM, AI-assisted workflows, and technical education.",
+      "Elijah Sam De Guzman is a Philippines-based technology and digital operations professional with experience in web development, website administration, IT support, customer service, CRM, AI-assisted workflows, and technical education.",
     images: [
       {
         url: "/public/images/og/elayism-social-preview.svg",
         width: 1200,
         height: 630,
-        alt: "Elay Sam De Guzman - Technology · Digital Operations · Creative Problem-Solving",
+        alt: "Elijah Sam De Guzman - Technology · Digital Operations · Creative Problem-Solving",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     creator: "@elayism",
-    title: "Elay Sam De Guzman | Web Development, Digital Operations & Technical Support",
+    title: "Elijah Sam De Guzman | Web Development, Digital Operations & Technical Support",
     description:
-      "Elay Sam De Guzman is a Philippines-based technology and digital operations professional.",
+      "Elijah Sam De Guzman is a Philippines-based technology and digital operations professional.",
     images: ["/public/images/og/elayism-social-preview.webp"],
   },
 };

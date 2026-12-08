@@ -1,6 +1,6 @@
 export const profile = {
-  displayName: "Elay",
-  fullName: "Elay Sam De Guzman",
+  displayName: "Elijah",
+  fullName: "Elijah Sam De Guzman",
   handle: "elayism",
   location: "Philippines",
   tagline: "I build, support, and improve digital experiences.",

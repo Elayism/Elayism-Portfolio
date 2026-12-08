@@ -27,7 +27,7 @@ export function Hero() {
             id="hero-heading"
             className="text-5xl sm:text-6xl font-semibold tracking-tight text-white leading-tight"
           >
-            Elay Sam De Guzman
+            Elijah Sam De Guzman
           </h1>
 
           <h2 className="text-3xl sm:text-4xl font-medium text-accent mt-2 leading-tight">
@@ -35,7 +35,7 @@ export function Hero() {
           </h2>
 
           <p className="text-lg sm:text-xl text-white/70 max-w-2xl mt-6 leading-relaxed">
-            I'm Elay, a technology and operations professional from the
+            I'm Elijah, a technology and operations professional from the
             Philippines. My experience spans web development, website
             administration, IT and customer support, digital operations, CRM,
             research, and technical education. I enjoy figuring things out,
@@ -74,7 +74,7 @@ export function Hero() {
           <div className="relative w-full max-w-md aspect-video">
             <PlaceholderImage
               src="/public/images/profile/elay-portrait-main.webp"
-              alt="Portrait of Elay Sam De Guzman"
+              alt="Portrait of Elijah Sam De Guzman"
               label="Portrait placeholder - upload your main portrait here"
               className="w-full h-full"
               fallbackLabel="Portrait image placeholder"

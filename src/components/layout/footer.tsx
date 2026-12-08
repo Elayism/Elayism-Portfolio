@@ -38,7 +38,7 @@ export function Footer() {
         </div>
 
         <p className="text-xs text-white/30 text-center font-mono">
-          {year ? `&copy; ${year}` : "&copy; 2026"} Elay Sam De Guzman. Built
+          {year ? `&copy; ${year}` : "&copy; 2026"} Elijah Sam De Guzman. Built
           with curiosity and care.
         </p>
       </div>

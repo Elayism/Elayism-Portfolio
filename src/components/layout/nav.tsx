@@ -26,10 +26,10 @@ export function Navbar() {
           <Link
             href="#home"
             className="flex items-center gap-2 text-xl font-bold text-white tracking-tighter"
-            aria-label="Elay Sam De Guzman homepage"
+            aria-label="Elijah Sam De Guzman homepage"
           >
             <span className="text-accent">elayism.</span>
-            <span>Elay</span>
+            <span>Elijah</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-8">

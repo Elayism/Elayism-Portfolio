@@ -39,7 +39,7 @@ export function About() {
             <div className="relative w-full aspect-square">
               <PlaceholderImage
                 src="/public/images/profile/elay-portrait-secondary.webp"
-                alt="Portrait of Elay Sam De Guzman"
+                alt="Portrait of Elijah Sam De Guzman"
                 label="Secondary portrait placeholder"
                 className="w-full h-full object-cover"
                 fallbackLabel="Secondary portrait"
@@ -53,7 +53,7 @@ export function About() {
             </h2>
 
             <p className="text-lg text-white/70 leading-relaxed mb-8">
-              I'm Elay Sam De Guzman, a Philippines-based technology and
+              I'm Elijah Sam De Guzman, a Philippines-based technology and
               digital operations professional with a background that doesn't
               fit into just one box.
             </p>
